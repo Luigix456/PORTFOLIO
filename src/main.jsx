@@ -11,6 +11,10 @@ const labels = {
 }
 const pageSize = 4
 const categories = [...new Set(projects.map((project) => project.category))]
+const experienceLabels = {
+  es: { title: 'Experiencia', years: 'años' },
+  en: { title: 'Experience', years: 'years' },
+}
 
 function readSection() {
   const section = window.location.hash.slice(1)
@@ -19,6 +23,10 @@ function readSection() {
 
 function publicFile(filename) {
   return `${import.meta.env.BASE_URL}${filename}`
+}
+
+function ProfileIcon({ name }) {
+  return <span className="profile-icon" aria-hidden="true" style={{ maskImage: `url("${publicFile(`icons/${name}.svg`)}")` }} />
 }
 
 function ProjectGallery({ language, text }) {
@@ -233,9 +241,9 @@ function App() {
             </div>
             {(profile.email || profile.github || profile.linkedin) && (
               <div className="contact-links">
-                {profile.email && <a href={`mailto:${profile.email}`}>{text.email}</a>}
-                {profile.github && <a href={profile.github}>GitHub</a>}
-                {profile.linkedin && <a href={profile.linkedin}>LinkedIn</a>}
+                {profile.email && <a href={`mailto:${profile.email}`}><ProfileIcon name="email" />{text.email}</a>}
+                {profile.github && <a href={profile.github}><ProfileIcon name="github" />GitHub</a>}
+                {profile.linkedin && <a href={profile.linkedin}><ProfileIcon name="linkedin" />LinkedIn</a>}
               </div>
             )}
           </section>
@@ -247,10 +255,21 @@ function App() {
               <h1 className="gradient-title" id="about-title">{text.about}</h1>
               <p>{personal.introduction}</p>
             </div>
+            <div className="experience-card">
+              <h2>{experienceLabels[language].title}</h2>
+              <p><ProfileIcon name="experience" />+{profile.experienceYears} {experienceLabels[language].years}</p>
+            </div>
             {profile.skills?.length > 0 && (
               <div className="about-skills">
-                <h2>{text.skills}</h2>
-                <ul className="tags">{profile.skills.map((skill) => <li key={skill}>{skill}</li>)}</ul>
+                <h2 className="gradient-title">{text.skills}</h2>
+                <ul className="skill-list">
+                  {profile.skills.map(({ name, icon }) => (
+                    <li key={name}>
+                      <span className="skill-icon"><img src={publicFile(`icons/${icon}.svg`)} alt="" width="34" height="34" /></span>
+                      <span>{name}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
             )}
           </section>

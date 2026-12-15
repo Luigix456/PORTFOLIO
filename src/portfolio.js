@@ -7,7 +7,21 @@ export const profile = {
   email: 'ditieriluis@gmail.com',
   github: 'https://github.com/Luigix456',
   linkedin: 'https://www.linkedin.com/in/luis-ignacio-ditieri-597a0a215/',
-  skills: ['C#', '.NET', 'EF Core', 'PHP', 'Laravel', 'React', 'TypeScript', 'PostgreSQL', 'SQL Server', 'MySQL', 'Git', 'Docker'],
+  experienceYears: 4,
+  skills: [
+    { name: 'C#', icon: 'csharp' },
+    { name: '.NET', icon: 'dotnet' },
+    { name: 'EF Core', icon: 'ef-core' },
+    { name: 'PHP', icon: 'php' },
+    { name: 'Laravel', icon: 'laravel' },
+    { name: 'React', icon: 'react' },
+    { name: 'TypeScript', icon: 'typescript' },
+    { name: 'PostgreSQL', icon: 'postgresql' },
+    { name: 'SQL Server', icon: 'sql-server' },
+    { name: 'MySQL', icon: 'mysql' },
+    { name: 'Git', icon: 'git' },
+    { name: 'Docker', icon: 'docker' },
+  ],
   translations: {
     en: {
       role: 'Backend and full-stack developer',
