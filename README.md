@@ -23,8 +23,8 @@ Para probar la versión de producción, usá `npm run build` y luego `npm run pr
 
 ## Publicar en GitHub Pages
 
-1. Subí el proyecto a la rama `main` de tu repositorio de GitHub, incluyendo [el flujo de publicación](.github/workflows/deploy.yml) y `package-lock.json`.
-2. En **Settings → Pages → Build and deployment → Source**, seleccioná **GitHub Actions**.
-3. En **Actions → Publicar en GitHub Pages**, elegí **Run workflow** si el primer despliegue todavía no se ejecutó. La URL aparece en **Settings → Pages** después del despliegue.
+1. En el repositorio `Luigix456/PORTFOLIO`, abrí **Settings → Pages**. GitHub Free requiere un repositorio público para usar Pages. Para mantenerlo privado, usá un plan compatible. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+2. En **Build and deployment → Source**, seleccioná **GitHub Actions**. Si el flujo anterior falló en `actions/configure-pages` con `Get Pages site failed`, revisá esta configuración.
+3. En **Actions → Publicar en GitHub Pages**, seleccioná **Run workflow** y ejecutalo desde `main`. Cuando termine, **Settings → Pages** muestra la URL del sitio.
 
-Cada push a `main` vuelve a compilar y publicar el sitio. Las rutas relativas de Vite permiten publicarlo desde la raíz o dentro de la ruta del repositorio.
+Con Pages habilitado, el [flujo de publicación](.github/workflows/deploy.yml) compila y publica el sitio con cada push a `main`. GitHub Actions genera `dist/` a partir del código fuente. Las rutas relativas de Vite permiten servir el sitio dentro de la ruta del repositorio.

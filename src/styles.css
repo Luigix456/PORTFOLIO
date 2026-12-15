@@ -225,8 +225,10 @@ img { display: block; max-width: 100%; }
   animation: gradient-shift 4s ease-in-out infinite alternate;
 }
 .hero .gradient-title {
-  margin: .35rem 0 .65rem;
+  margin: .35rem 0 .4rem;
+  padding-block-end: .08em;
   font-size: clamp(2.9rem, 8vw, 5rem);
+  line-height: 1.22;
   animation: rise 650ms 500ms backwards, gradient-shift 4s ease-in-out infinite alternate;
 }
 .hero .greeting { animation: rise 650ms 350ms backwards; }
