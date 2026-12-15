@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.npm-cache/
+/portfolio-main.zip
+/imagenes/*/*.mp4
