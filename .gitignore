@@ -3,3 +3,4 @@ dist/
 .npm-cache/
 /portfolio-main.zip
 /imagenes/*/*.mp4
+/imagenes/*/web/*.mkv
