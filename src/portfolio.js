@@ -10,7 +10,6 @@ export const profile = {
   email: 'ditieriluis@gmail.com',
   github: 'https://github.com/Luigix456',
   linkedin: 'https://www.linkedin.com/in/luis-ignacio-ditieri-597a0a215/',
-  experienceYears: 4,
   skillGroups: [
     {
       label: { es: 'Lenguajes', en: 'Languages' },

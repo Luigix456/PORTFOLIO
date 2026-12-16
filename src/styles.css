@@ -288,27 +288,6 @@ img { display: block; max-width: 100%; }
 .section-intro { text-align: center; margin-bottom: 1.6rem; animation: rise 600ms 140ms backwards; }
 .section-intro p { max-width: 54ch; margin: .85rem auto 0; color: var(--muted); line-height: 1.65; }
 .about .section-intro p { max-width: 65ch; }
-.experience-card {
-  width: min(100%, 15rem);
-  margin: 1.75rem auto 0;
-  padding: .95rem 1rem 1.1rem;
-  border: 1px solid var(--accent);
-  border-radius: .95rem;
-  background: var(--pill);
-  text-align: center;
-  animation: rise 600ms 250ms backwards;
-}
-.experience-card h2 { color: var(--accent); font-size: 1.05rem; }
-.experience-card p {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: .45rem;
-  margin-top: .45rem;
-  font-size: 1.35rem;
-  font-weight: 650;
-}
-.experience-card .profile-icon { width: .8em; height: .8em; }
 .about-skills { margin-top: 2.6rem; text-align: center; }
 .about-skills h2 { font-size: clamp(1.6rem, 4vw, 2rem); line-height: 1.25; }
 .skill-groups {

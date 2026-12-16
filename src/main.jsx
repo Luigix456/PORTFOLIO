@@ -34,10 +34,6 @@ const technologyIcons = {
   Redis: 'redis',
   Meilisearch: 'meilisearch',
 }
-const experienceLabels = {
-  es: { title: 'Experiencia', years: 'años' },
-  en: { title: 'Experience', years: 'years' },
-}
 const studyLabels = {
   es: { role: 'Mi Rol', challenge: 'El desafío', objective: 'Objetivo', responsibilities: 'Funciones', steps: 'Cómo se desarrolló', result: 'El resultado', learning: 'Aprendizaje', media: 'Capturas y videos', demo: 'Visitar sitio' },
   en: { role: 'My Role', challenge: 'The challenge', objective: 'Objective', responsibilities: 'Responsibilities', steps: 'How it was built', result: 'The outcome', learning: 'What I learned', media: 'Screenshots and videos', demo: 'Visit site' },
@@ -376,10 +372,6 @@ function App() {
             <div className="section-intro">
               <h1 className="gradient-title" id="about-title">{text.about}</h1>
               {personal.introduction.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-            </div>
-            <div className="experience-card">
-              <h2>{experienceLabels[language].title}</h2>
-              <p><ProfileIcon name="experience" />+{profile.experienceYears} {experienceLabels[language].years}</p>
             </div>
             {profile.skillGroups.length > 0 && (
               <section className="about-skills" aria-labelledby="skills-title">
